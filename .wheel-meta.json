@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1125,
+  "structure": "umbrella",
+  "slug": "electriciansouthbrisbane-151",
+  "project": "electrical-services-south-brisbane-aaf364c43b3c1ea74fefe893c508",
+  "parent_t1_ref": "electriciansouthbrisbane-008",
+  "node_role": "buffer",
+  "money_target": "electriciansouthbrisbane.au",
+  "primary_kw": "electrical services south brisbane",
+  "intended_url": "https://sites-e470-2.web.app/electrical-services-south-brisbane-aaf364c43b3c1ea74fefe893c508/",
+  "tier": "T2",
+  "writeback_nonce": "f1e12f240c5bd0c3",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/electrical-services-south-brisbane-electriciansouthbrisbane-008/",
+      "anchor": "Electrical Services South Brisbane: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
